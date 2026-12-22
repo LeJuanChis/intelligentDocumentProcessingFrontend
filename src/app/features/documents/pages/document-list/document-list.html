@@ -10,7 +10,7 @@
       </a>
 
       <span class="text-sm font-bold text-indigo-600">
-        DocuMind AI
+        IDP AI
       </span>
     </div>
   </header>
@@ -255,12 +255,11 @@
                   </td>
 
                   <td class="px-6 py-4 text-right">
-                    <button
-                      type="button"
-                      (click)="openDetails(doc)"
+                    <a
+                      [routerLink]="['/documents', doc.id]"
                       class="font-semibold text-indigo-600 hover:underline">
                       View details
-                    </button>
+                  </a>
                   </td>
 
                 </tr>
